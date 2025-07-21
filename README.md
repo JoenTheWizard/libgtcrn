@@ -51,9 +51,11 @@ If prerequisites are met, you can simply just run `make` to produce
 - `libgtcrn.so` - GTCRN library shared object binary 
 - `libgstgtcrn.so` - GTCRN GStreamer plugin (copy this to your GStreamer folder, typically located `/usr/lib/x86_64-linux-gnu/gstreamer1.0/`)
 
-2. If you just want the `libgtcrn.so`, simply run `make libgtcrn.so`
+You can also pull a sample model by doing `make pull-model`.
 
-3. If you just want the `libgstgtcrn.so`, simply run `make libgstgtcrn.so`.
+1. If you just want the `libgtcrn.so`, simply run `make libgtcrn.so`
+
+2. If you just want the `libgstgtcrn.so`, simply run `make libgstgtcrn.so`.
 
 **NOTE**: You can set the `ONNXLIB` parameter for ONNX lib and `ONNXINC` for ONNX header include (example `make ONNXLIB=/path/to/onnx-lib ONNXINC=/path/to/onnx-inc`)
 
