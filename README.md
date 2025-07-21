@@ -8,6 +8,14 @@ Includes:
 
 Credit to [Xiaobin-Rong's GTCRN model](https://github.com/Xiaobin-Rong/gtcrn)
 
+## GTCRN Project structure
+
+- `audio/` - WAV audio samples
+- `example/` - Example GTCRN library usage
+- `gst/` - GTCRN GStreamer implementation
+- `gtcrn/` - GTCRN Library implementation
+- `util/` - Utility libs/headers for other purposes
+
 ## Build steps
 
 This project requires `onnxruntime` and `fftw3`. For `onnxruntime` you will need to either build it or you can simply download it from the [releases](https://github.com/microsoft/onnxruntime/releases/). For build instructions of `onnxruntime`, refer below.
