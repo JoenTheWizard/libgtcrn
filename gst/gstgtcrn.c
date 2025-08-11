@@ -66,7 +66,7 @@ static void gst_gtcrn_class_init(GstGtcrnClass *klass) {
         "GTCRN Audio Denoiser",
         "Filter/Effect/Audio",
         "Removes noise from audio using GTCRN neural network",
-        "Jacques Software <software@jacques.com.au>");
+        "Joe Nicola <jnicola@jacques.com.au>");
 
     gst_element_class_add_static_pad_template(element_class, &sink_template);
     gst_element_class_add_static_pad_template(element_class, &src_template);
@@ -253,7 +253,7 @@ static gboolean gst_gtcrn_stop(GstBaseTransform *trans) {
     return TRUE;
 }
 
-/* TODO: Fix the clicking/popping sounds. Could have something to do with the
+/* TODO: Fix clicking sounds. Likely culprits might be with the
  * frame buffering, overlap or fade-in/out effects.
  * https://dsp.stackexchange.com/questions/81333/inverse-stft-causing-unwanted-noise-spikes */
 static GstFlowReturn gst_gtcrn_transform_ip(GstBaseTransform *trans, GstBuffer *buf) {
