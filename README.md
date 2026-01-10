@@ -1,6 +1,6 @@
 # GTCRN library
 
-GTCRN library in C. 
+The GTCRN library in C used for audio denoising.
 
 Includes: 
 - Offline processing example
